@@ -1,0 +1,4 @@
+﻿shot_id,first_frame,last_frame_inclusive,fps,seconds,resolution,camera,master,subject,movement,audio
+S01,1,96,24,4,1280x720,Orbit,04_render/S01/F_%04d.png,折叠屏手机,低角度折合轮廓,06_audio/Sound.wav
+S02,97,216,24,5,1280x720,Orbit.001,04_render/S02/F_%04d.png,折叠屏手机,铰链与折痕微距,06_audio/Sound.wav
+S03,217,336,24,5,1280x720,Orbit.002,04_render/S03/F_%04d.png,折叠屏手机,展开及全貌环绕,06_audio/Sound.wav
