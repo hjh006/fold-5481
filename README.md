@@ -1,3 +1,5 @@
+**#5481 · [从此处核对 V2 的清单、权属、逐镜预览与复验数据](evidence-v2/README.md)**　[直接看时间线](https://github.com/hjh006/fold-5481/releases/download/v2.0.0/Fold-5481-V2-Timeline.jpg)。请以 V2 发行附件为准，旧版文件保留供回溯。
+
 > **新版优先（2026-12-30）：请以 [V2 正式 Release](https://github.com/hjh006/fold-5481/releases/tag/v2.0.0) 为主，完整源工程、336 帧及双版成片见 Release 资产。** [新版交付说明](V2-DELIVERY.md) · [V1 固定历史版本](https://github.com/hjh006/fold-5481/tree/8d43df7caee06f9bea1448ec2e054a9140516695)。以下内容保留为 V1 历史说明。
 
 # 折叠屏手机 · Fold

@@ -1,0 +1,4 @@
+scene,first,last_inclusive,frames,seconds,camera,lens_mm,action,sequence,preview,contact,side_by_side
+S01,1,96,96,4.0,Orbit,58.0,S01 从低角度观察两半机身折合时的侧边轮廓和外屏边缘。,04_render/S01/F_%04d.png,08_preview/S01/Preview.mp4,08_preview/S01/Contact.jpg,08_preview/S01/FrameMatch.jpg
+S02,97,216,120,5.0,Orbit.001,61.0,S02 靠近铰链与内屏折痕，展示两侧边框和弯折区的过渡。,04_render/S02/F_%04d.png,08_preview/S02/Preview.mp4,08_preview/S02/Contact.jpg,08_preview/S02/FrameMatch.jpg
+S03,217,336,120,5.0,Orbit.002,52.0,S03 镜头随两半机身展开而后移，环绕展示内屏和机身的整体比例。,04_render/S03/F_%04d.png,08_preview/S03/Preview.mp4,08_preview/S03/Contact.jpg,08_preview/S03/FrameMatch.jpg

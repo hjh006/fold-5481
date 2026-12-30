@@ -1,0 +1,151 @@
+{
+  "title": "Fold",
+  "version": "V2",
+  "order": "5481",
+  "subject": "折叠屏手机",
+  "project": "01_project/Fold.blend",
+  "blender": "4.3.2",
+  "engine": "Cycles CPU",
+  "samples": 18,
+  "seed": 11,
+  "adaptive": false,
+  "denoise": false,
+  "colour": "AgX / AgX - Medium High Contrast",
+  "frame_range": [
+    1,
+    336
+  ],
+  "seconds": 14,
+  "fps": 24,
+  "size": [
+    1280,
+    720
+  ],
+  "sequence": "RGB PNG 16 bits per channel",
+  "shots": [
+    {
+      "shot": "S01",
+      "first": 1,
+      "last": 96,
+      "frame_count": 96,
+      "duration_s": 4.0,
+      "keyframes": [
+        1,
+        48,
+        96
+      ],
+      "matched_frames": [
+        1,
+        12,
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96
+      ],
+      "preview": "08_preview/S01/Preview.mp4",
+      "input_folder": "04_render/S01",
+      "match_folder": "08_preview/S01/match"
+    },
+    {
+      "shot": "S02",
+      "first": 97,
+      "last": 216,
+      "frame_count": 120,
+      "duration_s": 5.0,
+      "keyframes": [
+        97,
+        156,
+        216
+      ],
+      "matched_frames": [
+        97,
+        111,
+        126,
+        141,
+        156,
+        171,
+        186,
+        201,
+        216
+      ],
+      "preview": "08_preview/S02/Preview.mp4",
+      "input_folder": "04_render/S02",
+      "match_folder": "08_preview/S02/match"
+    },
+    {
+      "shot": "S03",
+      "first": 217,
+      "last": 336,
+      "frame_count": 120,
+      "duration_s": 5.0,
+      "keyframes": [
+        217,
+        276,
+        336
+      ],
+      "matched_frames": [
+        217,
+        231,
+        246,
+        261,
+        276,
+        291,
+        306,
+        321,
+        336
+      ],
+      "preview": "08_preview/S03/Preview.mp4",
+      "input_folder": "04_render/S03",
+      "match_folder": "08_preview/S03/match"
+    }
+  ],
+  "checks": "08_preview/Checks.json",
+  "render_log": "09_evidence/Render.csv",
+  "checksum": "SHA256SUMS",
+  "rights": "RIGHTS.md",
+  "rights_annex": "RightsFiles.csv",
+  "simulation": null,
+  "assets": "Embedded geometry and procedural materials",
+  "assembly": "05_edit/Assembly.blend",
+  "sound_source": "06_audio/Sound.wav",
+  "output": [
+    {
+      "path": "07_output/Silent.mp4",
+      "sha256": "a666d2e3e2f2537077473d803d8b18de8eae6b4909f01a4a3f71b3fdcdbf9ac1",
+      "frames": 336,
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "duration_s": 14.0,
+      "last_pts_s": 13.958333333333334,
+      "pts_contiguous": true,
+      "full_decode": true,
+      "audio_streams": 0,
+      "ordered_packet_and_timing_sha256": "576d27e6d7b8c562733068a0fd37b61aef259f8ff8ab8e8e9d82823fb682c0c2",
+      "annex_b_sha256": "0d99ca33fa8c22fd701fee81cd2c3309f350d99826d47e060a0ebf0259fab536"
+    },
+    {
+      "path": "07_output/Sound.mp4",
+      "sha256": "45979949320195b2873636d9b6295f1fa2300ce195d2092193f5472a03633a87",
+      "frames": 336,
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "duration_s": 14.0,
+      "last_pts_s": 13.958333333333334,
+      "pts_contiguous": true,
+      "full_decode": true,
+      "audio_streams": 1,
+      "ordered_packet_and_timing_sha256": "576d27e6d7b8c562733068a0fd37b61aef259f8ff8ab8e8e9d82823fb682c0c2",
+      "annex_b_sha256": "0d99ca33fa8c22fd701fee81cd2c3309f350d99826d47e060a0ebf0259fab536"
+    }
+  ],
+  "sequence_hash": "8088fd1688eae22a6a002f752df7f5dee36381feb9174e10907f59b447adc11a",
+  "original_commit": "8d43df7caee06f9bea1448ec2e054a9140516695",
+  "original_project_sha256": "bdd062d278029ebddedbd0e57b734f7933aed1d5cadea16e4db9e82ba24f41e7",
+  "project_sha256": "2a7d854dd43f488446bfe6fe96514133014be478520798ac536bf4044b1698ad",
+  "cross_machine_test": false
+}

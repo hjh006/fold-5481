@@ -1,0 +1,58 @@
+{
+  "order": "5481",
+  "version": "V2",
+  "release": "https://github.com/hjh006/fold-5481/releases/tag/v2.0.0",
+  "release_tag_commit": "2b8ae084bdd5e22fd5d0213a2a73e9220fe58e15",
+  "suite_sha256": "50adb7c43967b9c737a2529a5bf21ffbc488a30dcf22ee8fc0de0582886f7271",
+  "scope": "仅依实际约定的商业广告用途及可授予权利。保留原 RIGHTS.md 的所有边界。此索引不代签或扩大许可。",
+  "files": {
+    "project": {
+      "path": "01_project/Fold.blend",
+      "sha256": "2a7d854dd43f488446bfe6fe96514133014be478520798ac536bf4044b1698ad"
+    },
+    "terms": {
+      "path": "RIGHTS.md",
+      "sha256": "fa2e5c9e47deaeb5bf5be72a3d57b7e3a019e38ba85d41ef83a7e77c2da36ce8"
+    },
+    "inventory": {
+      "path": "RightsFiles.csv",
+      "sha256": "a3c123e2527580b978c0af56323eb31755196ea2863fc6513b3b3d9eace16de8"
+    },
+    "source_and_tools": {
+      "path": "BOM.csv",
+      "sha256": "0ebdd0e497a07bc3d55cb24f8215f7d1c5169f5f6db3fb6513e843d9600cf361"
+    },
+    "observational_references": {
+      "path": "reference-to-model.md",
+      "sha256": "e4b256d4043ddc8ca7167303246e55e1635bee3985039fe56c9e1e77095aebf8"
+    },
+    "release_manifest": {
+      "path": "manifest.json",
+      "sha256": "50bfb386881f32f0f131dac87ad5ccee104839e72cf5cb7621b0f01328c5e11b"
+    },
+    "editing": {
+      "path": "05_edit/Assembly.blend",
+      "sha256": "3cb52fd6331569b8b9fe3494866b92f8be7d80242cb6729979a6e3764a7bdaed"
+    },
+    "sound": {
+      "path": "06_audio/Sound.wav",
+      "sha256": "00824294e407a221b0acbdbc1ad52c511b5cb12b1ff5966e44e5110f60017ca2"
+    },
+    "audio_source": {
+      "path": "06_audio/sonic.py",
+      "sha256": "fe057c7e665a762d64e39cac943319f8f25fd91ab4c14a36ddae1c7c799c0765"
+    },
+    "silent_master": {
+      "path": "07_output/Silent.mp4",
+      "sha256": "a666d2e3e2f2537077473d803d8b18de8eae6b4909f01a4a3f71b3fdcdbf9ac1"
+    },
+    "sound_master": {
+      "path": "07_output/Sound.mp4",
+      "sha256": "45979949320195b2873636d9b6295f1fa2300ce195d2092193f5472a03633a87"
+    },
+    "preview": {
+      "path": "08_preview/Timeline.jpg",
+      "sha256": "fec618e847dd506d7165d7224c3bfcd37642531079e90e366e667c931392cda3"
+    }
+  }
+}

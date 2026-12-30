@@ -1,0 +1,133 @@
+{
+  "suite": "Fold-5481-V2-Suite.zip",
+  "sha256": "50adb7c43967b9c737a2529a5bf21ffbc488a30dcf22ee8fc0de0582886f7271",
+  "bytes": 20384622,
+  "frames": [
+    {
+      "name": "Fold-5481-V2-Frames-0001-0024.zip",
+      "sha256": "264b6965c522fdfb2652ff5f2f3816aad209e8775f0b3b9c8f347f08cd5313da",
+      "bytes": 72589214,
+      "first": 1,
+      "last": 24,
+      "count": 24,
+      "seconds": 13.9
+    },
+    {
+      "name": "Fold-5481-V2-Frames-0025-0048.zip",
+      "sha256": "d4d72134448db3bcfa3169efcf156b5dbe49b193cfe6a61458fe53517f6bc03d",
+      "bytes": 65427571,
+      "first": 25,
+      "last": 48,
+      "count": 24,
+      "seconds": 12.75
+    },
+    {
+      "name": "Fold-5481-V2-Frames-0049-0072.zip",
+      "sha256": "abde54b5f0ea8fff563d080ec48c4486af01ac524bcb193e2991bf924ddf54a4",
+      "bytes": 60389785,
+      "first": 49,
+      "last": 72,
+      "count": 24,
+      "seconds": 13.61
+    },
+    {
+      "name": "Fold-5481-V2-Frames-0073-0096.zip",
+      "sha256": "d34c72694ac342e701791142279fc198cd7d8478a6a32126066adbc0f8514f02",
+      "bytes": 57327189,
+      "first": 73,
+      "last": 96,
+      "count": 24,
+      "seconds": 12.01
+    },
+    {
+      "name": "Fold-5481-V2-Frames-0097-0120.zip",
+      "sha256": "2514e34157a3a12c5d43436c2b55d3528ad4e06ba72cd6c0111b7616000cb403",
+      "bytes": 65955651,
+      "first": 97,
+      "last": 120,
+      "count": 24,
+      "seconds": 11.52
+    },
+    {
+      "name": "Fold-5481-V2-Frames-0121-0144.zip",
+      "sha256": "f9045f25a3f18549bafbae61b67e0b5f7703ff58f273126407dc4e8ea8a03225",
+      "bytes": 67411523,
+      "first": 121,
+      "last": 144,
+      "count": 24,
+      "seconds": 12.64
+    },
+    {
+      "name": "Fold-5481-V2-Frames-0145-0168.zip",
+      "sha256": "7aee2cfc3b3102c8681663b519c7c5e387a1265a41aabb53316431f8c4665e3f",
+      "bytes": 65910032,
+      "first": 145,
+      "last": 168,
+      "count": 24,
+      "seconds": 12.38
+    },
+    {
+      "name": "Fold-5481-V2-Frames-0169-0192.zip",
+      "sha256": "09bd1f7c4b34ea14d9d79248bf1c08b42b57dac4153cb57a6ff8332c39d29c15",
+      "bytes": 60874120,
+      "first": 169,
+      "last": 192,
+      "count": 24,
+      "seconds": 12.77
+    },
+    {
+      "name": "Fold-5481-V2-Frames-0193-0216.zip",
+      "sha256": "ca8bf82e1e3cc38aaeaa9b14b65982e6e51bfb04779e0dee19afb8a75ace2bc3",
+      "bytes": 48727515,
+      "first": 193,
+      "last": 216,
+      "count": 24,
+      "seconds": 8.22
+    },
+    {
+      "name": "Fold-5481-V2-Frames-0217-0240.zip",
+      "sha256": "562f79d3b2cc67bf6b45a646081a9fe80e4ba916baf3b4f9e69bd95bfca803ba",
+      "bytes": 60021350,
+      "first": 217,
+      "last": 240,
+      "count": 24,
+      "seconds": 11.0
+    },
+    {
+      "name": "Fold-5481-V2-Frames-0241-0264.zip",
+      "sha256": "152b56916622bed7ede70fdad5b98555d6168831d2de61e6a2fba2ec262b039d",
+      "bytes": 63156185,
+      "first": 241,
+      "last": 264,
+      "count": 24,
+      "seconds": 9.29
+    },
+    {
+      "name": "Fold-5481-V2-Frames-0265-0288.zip",
+      "sha256": "3c2ebf2c500940b9b998470e0cd5f4989cf360e4280ab136a35375a988c13657",
+      "bytes": 63808366,
+      "first": 265,
+      "last": 288,
+      "count": 24,
+      "seconds": 16.36
+    },
+    {
+      "name": "Fold-5481-V2-Frames-0289-0312.zip",
+      "sha256": "0886fd6b67ed9514fb98d5e4064ebdf82fd2c4d992f99a2ac1ed196c52150566",
+      "bytes": 65351184,
+      "first": 289,
+      "last": 312,
+      "count": 24,
+      "seconds": 15.05
+    },
+    {
+      "name": "Fold-5481-V2-Frames-0313-0336.zip",
+      "sha256": "4c2a30e8c623ef4bf3eed4d813667b88e1ee52350a3653a3e018ce057ac63571",
+      "bytes": 64432913,
+      "first": 313,
+      "last": 336,
+      "count": 24,
+      "seconds": 13.37
+    }
+  ]
+}

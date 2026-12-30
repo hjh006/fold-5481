@@ -1,0 +1,8 @@
+item,origin,scope,rights_or_license
+01_project + 04_render,PhoenAIx Studio,"original product, shaders, cameras and rendered sequence",agreed commercial ad use
+05_edit + 07_output + 08_preview,PhoenAIx Studio,"assembly, encoding recipe, picture and inspection media",agreed commercial ad use
+06_audio,PhoenAIx Studio,"original editorial sound effects, synthesis script and PCM, no music",agreed commercial ad use
+External media / fonts / licensed stock,none,none added,not applicable
+Blender 4.3.2,tool only,not redistributed,GPL-3.0-or-later https://www.blender.org/about/license/
+FFmpeg 7.1.6-0+deb13u1,tool only,not redistributed,depends on build incl. libx264 https://ffmpeg.org/legal.html
+Python and NumPy,optional audio editing tools,not redistributed,PSF and BSD-3-Clause respectively

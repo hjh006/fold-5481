@@ -1,0 +1,9 @@
+项,范围,核对入口,制作侧核对结果
+1,折叠屏手机商业广告与时长,07_output/Silent.mp4 + Sound.mp4,14.000 秒，24 fps，336 帧。按每秒人民币 25 元得 350 元。订单金额 US$48.53 依约，无新增收费。
+2,原生场景和动画相机,01_project/Fold.blend · shotlist.csv,已重开 3 镜，逐帧检查相机与反射板变换。
+3,可编辑造型、材质与显示面,reference-to-model.md · 09_evidence/Reopen.json,Borealis • folded silk，未检出外部文件依赖。
+4,仿真与缓存,03_cache/README.md,不适用，未采用物理解算。
+5,高位深序列和复渲,04_render · 09_evidence/Rerender.csv,RGB16 PNG 1280×720，336 张 CRC 核验，逐镜首中尾重渲像素一致。
+6,后期和声音,05_edit/Assembly.blend · 06_audio · 09_evidence/VSE.csv,相对引用。静音无音轨，有声使用同视频流配原创 AAC，附 WAV 和音效脚本。
+7,逐镜预览及同帧比对,08_preview/Checks.json · Shots.json,逐镜低码率视频、联系表、同帧对照，全片解码和序列比对。
+8,权属链、文件附件、复开,RIGHTS.md · BOM.csv · RightsFiles.csv · SHA256SUMS,同机新目录独立进程核对。未做实体跨机验证，买方验收另计。
